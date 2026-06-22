@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIGNESH M | Software Developer Portfolio</title>
+<meta name="description" content="Portfolio of Vignesh M, a Software Developer specializing in Core Java, Spring Boot, REST APIs and full-stack web development.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="bg-grid"></div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+
+    <h2 class="logo"><a href="#home">VM<span>Portfolio</span></a></h2>
+
+    <nav class="desktop-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#portfolio" class="nav-link">Tools</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+</header>
+
+<!-- ===== MOBILE NAV DRAWER ===== -->
+<nav class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#portfolio" class="mobile-link">Tools</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+</nav>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="hero-eyebrow">Hello, I'm</p>
+
+        <h1>
+            VIGNESH M
+            <span id="typing"></span>
+        </h1>
+
+        <p>
+            I build reliable backend systems with Core Java &amp; Spring Boot,
+            and bring them to life with clean, responsive front-ends.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">
+                View Projects
+                <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="VIGNESH_M_FlowCV_Resume_2026-06-18.pdf" class="btn primary-btn" id="cvBtn" download="Vignesh_M_Resume.pdf">
+                Download CV
+                <i class="fas fa-download"></i>
+            </a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/vigneshmr747-cpu" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/vignesh-m-727822406" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:vigneshmr747@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
+        </div>
+
+    </div>
+
+    <div class="scroll-cue">
+        <span></span>
+        Scroll
+    </div>
+
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Turning backend logic into complete digital experiences</p>
+        </div>
+
+        <div class="about-wrapper">
+
+            <div class="about-image">
+                <div class="image-ring"></div>
+                <img class="profile-photo" src="img.jpeg" alt="Vignesh M profile photo">
+            </div>
+
+            <div class="about-content">
+                <h3>Core Java Developer with a <span>Full-Stack edge</span></h3>
+
+                <p>
+                    I'm a motivated, detail-oriented developer with a strong foundation in
+                    Java, Spring Boot, JDBC, REST APIs, and MySQL. I enjoy building scalable
+                    applications, wiring up databases cleanly, and shipping backend systems
+                    that actually hold up in production.
+                </p>
+
+                <p>
+                    On the front end, I work with HTML, CSS, JavaScript and React to turn
+                    that backend logic into interfaces people enjoy using — with Git and
+                    GitHub keeping it all version-controlled along the way.
+                </p>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>vigneshmr747@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 80159 44505</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Tiruvannamalai, Tamil Nadu</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>MCA, CGPA 8.59</span>
+                    </div>
+                </div>
+
+                <div class="about-buttons">
+                    <a href="Vignesh_M_Resume.pdf" class="btn primary" download="Vignesh_M_Resume.pdf">
+                        Download CV
+                    </a>
+
+                    <a href="#projects" class="btn secondary">
+                        View Projects
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section id="stats" class="stats-section">
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <div class="icon-circle">
+                <i class="fas fa-code"></i>
+            </div>
+            <div class="stat-number" data-target="3">0</div>
+            <h3>PROJECTS BUILT</h3>
+            <p>Web Apps &amp; Java Console Systems</p>
+            <span class="arrow">↗</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon-circle">
+                <i class="fas fa-award"></i>
+            </div>
+            <div class="stat-number" data-target="4">0</div>
+            <h3>CERTIFICATIONS</h3>
+            <p>Verified Professional Credentials</p>
+            <span class="arrow">↗</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon-circle">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="stat-number" data-target="2">0</div>
+            <h3>INTERNSHIPS</h3>
+            <p>Backend &amp; Full-Stack Experience</p>
+            <span class="arrow">↗</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="education">
+
+    <div class="section-heading">
+        <h2>
+            <i class="fas fa-graduation-cap"></i>
+            Education History
+        </h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+                <span class="badge ongoing">2023 - 2025</span>
+                <h3>MCA — Master of Computer Application</h3>
+                <h4>Karpagam Academy of Higher Education</h4>
+                <p>CGPA: 8.59</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+                <span class="badge">2019 - 2022</span>
+                <h3>BSc Physics</h3>
+                <h4>Aruna Vidhya Arts &amp; Science College</h4>
+                <p>CGPA: 7.84</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="education experience">
+
+    <div class="section-heading">
+        <h2>
+            <i class="fas fa-briefcase"></i>
+            Experience
+        </h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+                <span class="badge experience-badge">Internship</span>
+                <h3>Java Backend Intern</h3>
+                <h4>TVK Technologies</h4>
+                <p>CRUD operations, debugging, API &amp; database integration</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="edu-card">
+                <span class="badge experience-badge">Internship</span>
+                <h3>Full-Stack Web Development Intern</h3>
+                <h4>Mist Software Solutions</h4>
+                <p>Built a responsive website using HTML, CSS &amp; JavaScript</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== TOOLS & CERTIFICATION ===== -->
+<section id="portfolio" class="portfolio">
+
+    <div class="section-title">
+        <h2>
+            <i class="fas fa-layer-group"></i>
+            Tools and Certification
+        </h2>
+        <p>Certifications and the technologies I work with</p>
+    </div>
+
+    <div class="portfolio-tabs">
+        <button class="tab-btn active" data-tab="certificates">Certificates</button>
+        <button class="tab-btn" data-tab="stack">Tech Stack</button>
+    </div>
+
+    <!-- Certificates -->
+    <div id="certificates" class="tab-content active-content">
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="card-content">
+                    <h3>Java Backend Development</h3>
+                    <p>TVK Technologies</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="card-content">
+                    <h3>MySQL</h3>
+                    <p>Great Learning</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="card-content">
+                    <h3>Software Development</h3>
+                    <p>Login360</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="card-content">
+                    <h3>Web Development</h3>
+                    <p>Great Learning</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Tech Stack -->
+    <div id="stack" class="tab-content">
+
+        <div class="marquee-wrap" id="marqueeWrap">
+            <div class="marquee-track" id="marqueeTrack">
+                <div class="stack-card"><i class="fab fa-java"></i><h3>Core Java</h3></div>
+                <div class="stack-card"><i class="fas fa-leaf"></i><h3>Spring Boot</h3></div>
+                <div class="stack-card"><i class="fas fa-database"></i><h3>JDBC</h3></div>
+                <div class="stack-card"><i class="fas fa-cloud-arrow-up"></i><h3>REST APIs</h3></div>
+                <div class="stack-card"><i class="fas fa-database"></i><h3>MySQL</h3></div>
+                <div class="stack-card"><i class="fab fa-html5"></i><h3>HTML5</h3></div>
+                <div class="stack-card"><i class="fab fa-css3-alt"></i><h3>CSS3</h3></div>
+                <div class="stack-card"><i class="fab fa-js"></i><h3>JavaScript</h3></div>
+                <div class="stack-card"><i class="fab fa-react"></i><h3>ReactJS</h3></div>
+                <div class="stack-card"><i class="fab fa-git-alt"></i><h3>Git</h3></div>
+                <div class="stack-card"><i class="fab fa-github"></i><h3>GitHub</h3></div>
+                <div class="stack-card"><i class="fas fa-code"></i><h3>OOP</h3></div>
+                <!-- duplicate set for seamless loop -->
+                <div class="stack-card"><i class="fab fa-java"></i><h3>Core Java</h3></div>
+                <div class="stack-card"><i class="fas fa-leaf"></i><h3>Spring Boot</h3></div>
+                <div class="stack-card"><i class="fas fa-database"></i><h3>JDBC</h3></div>
+                <div class="stack-card"><i class="fas fa-cloud-arrow-up"></i><h3>REST APIs</h3></div>
+                <div class="stack-card"><i class="fas fa-database"></i><h3>MySQL</h3></div>
+                <div class="stack-card"><i class="fab fa-html5"></i><h3>HTML5</h3></div>
+                <div class="stack-card"><i class="fab fa-css3-alt"></i><h3>CSS3</h3></div>
+                <div class="stack-card"><i class="fab fa-js"></i><h3>JavaScript</h3></div>
+                <div class="stack-card"><i class="fab fa-react"></i><h3>ReactJS</h3></div>
+                <div class="stack-card"><i class="fab fa-git-alt"></i><h3>Git</h3></div>
+                <div class="stack-card"><i class="fab fa-github"></i><h3>GitHub</h3></div>
+                <div class="stack-card"><i class="fas fa-code"></i><h3>OOP</h3></div>
+            </div>
+        </div>
+        <p class="marquee-hint">Hover or touch to pause</p>
+
+    </div>
+
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="projects">
+
+    <div class="section-title">
+        <h2>
+            <i class="fas fa-diagram-project"></i>
+            Projects
+        </h2>
+        <p>Click a project to see what's inside</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card" tabindex="0" data-project="ecommerce">
+            <div class="project-card-inner">
+                <div class="project-face project-front">
+                    <div class="project-icon"><i class="fas fa-cart-shopping"></i></div>
+                    <h3>E-Commerce Website</h3>
+                    <p>Full Stack Shopping Platform</p>
+                    <span class="tap-hint">Click to view details <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="project-face project-back">
+                    <h3>E-Commerce Website</h3>
+                    <p>Responsive online shopping platform with product browsing, search, filtering, a shopping cart and checkout — built with HTML, CSS and JavaScript.</p>
+                    <div class="tech-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <span class="tap-hint">Click to flip back <i class="fas fa-rotate-left"></i></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" tabindex="0" data-project="movie">
+            <div class="project-card-inner">
+                <div class="project-face project-front">
+                    <div class="project-icon"><i class="fas fa-film"></i></div>
+                    <h3>Movie Ticket Booking System</h3>
+                    <p>Java Console Application</p>
+                    <span class="tap-hint">Click to view details <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="project-face project-back">
+                    <h3>Movie Ticket Booking</h3>
+                    <p>Console-based Java app to view movies, book tickets, select seats, cancel bookings and generate booking details — built with OOP, Collections and exception handling.</p>
+                    <div class="tech-tags">
+                        <span>Java</span><span>OOP</span><span>Collections</span>
+                    </div>
+                    <span class="tap-hint">Click to flip back <i class="fas fa-rotate-left"></i></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" tabindex="0" data-project="bus">
+            <div class="project-card-inner">
+                <div class="project-face project-front">
+                    <div class="project-icon"><i class="fas fa-bus"></i></div>
+                    <h3>Bus Reservation System</h3>
+                    <p>Java Console Application</p>
+                    <span class="tap-hint">Click to view details <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="project-face project-back">
+                    <h3>Bus Reservation System</h3>
+                    <p>Console-based Java app to search buses, reserve seats, cancel tickets and manage passenger details — using OOP, Collections and exception handling.</p>
+                    <div class="tech-tags">
+                        <span>Java</span><span>OOP</span><span>Collections</span>
+                    </div>
+                    <span class="tap-hint">Click to flip back <i class="fas fa-rotate-left"></i></span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+
+    <div class="section-title">
+        <h2>
+            <i class="fas fa-paper-plane"></i>
+            Contact Me
+        </h2>
+        <p>Let's build something amazing together</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <div class="info-card">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>vigneshmr747@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 80159 44505</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-location-dot"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>Tiruvannamalai, Tamil Nadu</p>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/vigneshmr747-cpu" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/vignesh-m-727822406" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:vigneshmr747@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+            <form id="contactForm">
+                <input type="text" id="cName" name="from_name" placeholder="Your Name" required>
+                <input type="email" id="cEmail" name="reply_to" placeholder="Your Email" required>
+                <input type="text" id="cSubject" name="subject" placeholder="Subject" required>
+                <textarea id="cMessage" name="message" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" id="contactSubmitBtn">
+                    <span class="btn-label">Send Message</span>
+                    <i class="far fa-paper-plane"></i>
+                </button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+<a href="VIGNESH_M_FlowCV_Resume_2026-06-18.pdf" class="footer-cv-btn" download="Vignesh_M_Resume.pdf">
+    <i class="fas fa-download"></i>
+    Download CV
+</a>
+
+<div class="footer-social">
+
+<a href="https://github.com/vigneshmr747-cpu" target="_blank" rel="noopener">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://linkedin.com/in/vignesh-m-727822406" target="_blank" rel="noopener">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="https://wa.me/918015944505" target="_blank" rel="noopener">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="mailto:vigneshmr747@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 Vignesh M. All Rights Reserved.</p>
+</div>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
